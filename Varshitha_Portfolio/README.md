@@ -1,0 +1,1 @@
+Place your resume as assets/resume.pdf and your photo as assets/profile.jpg.
